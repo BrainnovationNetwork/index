@@ -161,8 +161,9 @@ Photos from Pexels (free to use): 6972757 practice at home, 6337114 phone on the
 /* ---------- people ---------- */
 #bn-neurotide .nt-people{padding:clamp(90px,11vw,160px) 0}
 #bn-neurotide .nt-people-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(50px,6vw,80px)}
-#bn-neurotide .nt-team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,4vw,64px)}
-#bn-neurotide .nt-person img{width:clamp(150px,14vw,210px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;margin-bottom:26px}
+#bn-neurotide .nt-team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,5vw,80px) clamp(40px,5vw,80px)}
+#bn-neurotide .nt-person{display:grid;grid-template-columns:clamp(130px,12vw,180px) 1fr;gap:clamp(22px,2.4vw,36px);align-items:start}
+#bn-neurotide .nt-person img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
 #bn-neurotide .nt-person h3{font-size:clamp(28px,2.2vw,36px);line-height:1.1;margin-bottom:4px}
 #bn-neurotide .nt-person .nt-role{color:var(--sky);font-weight:600;font-size:16px;margin-bottom:14px}
 #bn-neurotide .nt-person p{font-size:17px;line-height:1.6}
@@ -247,6 +248,8 @@ Photos from Pexels (free to use): 6972757 practice at home, 6337114 phone on the
   #bn-neurotide .nt-card p{color:rgba(255,255,255,.85);font-size:17px}
   #bn-neurotide .nt-people-head,#bn-neurotide .nt-price-grid,#bn-neurotide .nt-faq-grid{grid-template-columns:1fr}
   #bn-neurotide .nt-team{grid-template-columns:1fr;gap:56px}
+  #bn-neurotide .nt-person{grid-template-columns:1fr}
+  #bn-neurotide .nt-person img{width:160px}
   #bn-neurotide .nt-week{grid-template-columns:62px 1fr}
   #bn-neurotide .nt-week b{font-size:50px}
   #bn-neurotide .nt-bar{display:block}
@@ -335,14 +338,15 @@ Photos from Pexels (free to use): 6972757 practice at home, 6337114 phone on the
     <div class="nt-wrap">
       <div class="nt-people-head nt-rv">
         <h2 class="nt-h2" style="margin:0">Who you'll hear from</h2>
-        <p class="nt-lead" style="color:rgba(255,255,255,.82)">The Week 2 sessions are run by 3 people from the Brainnovation Network team who work with members every day.</p>
+        <p class="nt-lead" style="color:rgba(255,255,255,.82)">The Week 2 sessions are led by 4 coaches and clinicians from the Brainnovation Network team.</p>
       </div>
       <div class="nt-team">
-        <div class="nt-person nt-rv"><img data-img="tanja.webp" alt="Tanja Yardley" width="440" height="440" loading="lazy"><h3>Tanja Yardley</h3><p class="nt-role">Founder and CEO</p><p>Tanja has worked as a physiotherapist for more than 30 years and has spent that time bringing neurotechnology into rehab, so she knows what it takes for people to keep at a change long enough to feel it. She leads March's session on purpose.</p></div>
-        <div class="nt-person nt-rv"><img data-img="chantale.webp" alt="Chantale Pamplin" width="440" height="440" loading="lazy"><h3>Chantale Pamplin</h3><p class="nt-role">Director of Operations</p><p>Chantale is a Registered Clinical Counsellor, and her background in human factors (how people actually use the systems built around them) shapes how she keeps NeuroTide simple to follow. She hosts the sessions in January, February, April and July, and she's the one who'll reply when you email to join.</p></div>
-        <div class="nt-person nt-rv"><img data-img="collin.webp" alt="Collin Adams" width="440" height="440" loading="lazy"><h3>Collin Adams</h3><p class="nt-role">Brain Health &amp; Functional Health Coach</p><p>Collin has spent years coaching people to rewire their brains, and he builds the training that clinics, sports teams and workplaces use to run brain and nervous system health programs. His EMT background keeps him focused on what people can realistically manage on a hard day. He's also building out The Brainnovation Hub, where every Wave and its forum live, and he leads May on calm and June on getting outside.</p></div>
+        <div class="nt-person nt-rv"><img data-img="tanja.webp" alt="Tanja Yardley" width="440" height="440" loading="lazy"><div><h3>Tanja Yardley</h3><p class="nt-role">Founder and CEO</p><p>Tanja has worked as a physiotherapist for more than 30 years and has spent that time bringing neurotechnology into rehab, so she knows what it takes for people to keep at a change long enough to feel it. She leads March's session on purpose.</p></div></div>
+        <div class="nt-person nt-rv"><img data-img="chantale.webp" alt="Chantale Pamplin" width="440" height="440" loading="lazy"><div><h3>Chantale Pamplin</h3><p class="nt-role">Cognitive and Brain Health Coach</p><p>Chantale helps people build healthier, more resilient brains, starting with sleep, rest and a calmer nervous system. She spent more than 20 years as a respiratory therapist in trauma and critical care, trained in sleep medicine, and now works as a Registered Clinical Counsellor with people whose jobs ask a lot of their brains and bodies. She hosts the sessions in January, February, April and July, and she's the one who'll reply when you email to join.</p></div></div>
+        <div class="nt-person nt-rv"><img data-img="chantal-bourke.webp" alt="Chantal Bourke" width="440" height="440" loading="lazy"><div><h3>Chantal Bourke</h3><p class="nt-role">Cognitive and Brain Health Coach</p><p>Chantal helps people understand how their brains work and use that to think, feel and function well, with a focus on attention, planning and follow-through, emotional regulation, stress and mental energy. She brings 15 years in hospital, community mental health and private practice as a Registered Clinical Counsellor and certified EMDR therapist, and she builds practical strategies that fit into a busy day.</p></div></div>
+        <div class="nt-person nt-rv"><img data-img="collin.webp" alt="Collin Adams" width="440" height="440" loading="lazy"><div><h3>Collin Adams</h3><p class="nt-role">Brain Health &amp; Functional Health Coach</p><p>Collin has spent more than 10 years in brain health, functional wellness and performance coaching. He turns neuroscience into practical plans for focus, stress, emotional regulation and recovery, for athletes, executives and anyone in a demanding role. He's also building out The Brainnovation Hub, where every Wave and its forum live, and he leads May on calm and June on getting outside.</p></div></div>
       </div>
-      <p class="nt-closer nt-rv">All 3 come together for a panel in December to close out the year.</p>
+      <p class="nt-closer nt-rv">The team comes together for a panel in December to close out the year.</p>
     </div>
   </section>
 
